@@ -22,7 +22,10 @@ ffi.cast
     for i in unumerate( cd )
         cd[i[0]] = i[0]+10
     [ c for c in cd ]
-    # var size and type eg list of different numerics and string should be used protocol
+    # var size and type eg list of 
+    # different numerics and string should be used serialization protocol
+    # eg byte type,4bytes size, var bytes data
+    # [type][size][data] , [type][seze][data] , ...
 
 
 pickle as p
