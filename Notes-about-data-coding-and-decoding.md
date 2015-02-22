@@ -16,7 +16,14 @@ ffi.cast
     cd = ffi.new("char []",word.encode('utf-8'))
     # decoding
     ffi.string(cd).decode('utf-8')
-    # list,tuples, handling with ffi.buffer ?todo: research it
+    # list,tuples, handling  ?todo: research it
+    # for fixed sized objects it is straight-forward
+    cd = ffi.new( 'uint32_t [10]' )
+    for i in unumerate( cd )
+        cd[i[0]] = i[0]+10
+    [ c for c in cd ]
+    # var size and type eg list of different numerics and string should be used protocol
+
 
 pickle as p
 
