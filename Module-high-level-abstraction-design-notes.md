@@ -19,7 +19,7 @@ env contains several db, controlled with ctl
 db contains working objects, and abstracts api
 db may return python emulated dict interface with inherited high level api methods, agregated code
 
-* SpApi(Object) <- init(c) c := cffi or embedded in cpython module sophia with same interface code invocation interface e.g. ffi 
+* SpApi(Object) <- init(c) c := cffi or embedded in cpython module sophia with same interface C code invocation and C data type exchange
 * SpEnv(Object) <- init(SpApi) define env and varios db, implements ctl
 * SpObject(Object) <- init(SpApi,SpDB)
 * SpCursor(Object) <- init(SpApi,SpDB)
