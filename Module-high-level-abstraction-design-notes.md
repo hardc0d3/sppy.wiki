@@ -1,4 +1,4 @@
-Sophia abstractions:
+Sophia object class abstractions:
 * env,  Environment, collection of sophia dbs
 * ctl, Controll, interface for managing env (adn dbs )
 * db, DB, collection of key, object pairs
